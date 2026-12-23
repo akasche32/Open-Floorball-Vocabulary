@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Fassung](GOVERNANCE.de.md) · ← [Back to README](README.md)
 
-This page is for everyone who builds tools on the vocabulary or proposes changes. If you only want to look up terms, the [term browser](https://jarse32.github.io/Open-Floorball-Vocabulary/) is the better place.
+This page is for everyone who builds tools on the vocabulary or proposes changes. If you only want to look up terms, the [term browser](https://akasche32.github.io/Open-Floorball-Vocabulary/) is the better place.
 
 ## Structure
 

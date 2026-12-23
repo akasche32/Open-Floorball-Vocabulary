@@ -13,7 +13,7 @@ import json
 import sys
 from pathlib import Path
 
-BROWSER = "https://jarse32.github.io/Open-Floorball-Vocabulary/"
+BROWSER = "https://akasche32.github.io/Open-Floorball-Vocabulary/"
 
 # Oberflächentexte; Sprachen ohne eigene Einträge nutzen Englisch
 T = {
