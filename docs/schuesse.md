@@ -1,6 +1,6 @@
 # Open Floorball Vocabulary – Schüsse – v0.4.0
 
-Bequemer zum Stöbern: die [interaktive Begriffsübersicht](https://jarse32.github.io/Open-Floorball-Vocabulary/?lang=de&module=shots).
+Bequemer zum Stöbern: die [interaktive Begriffsübersicht](https://akasche32.github.io/Open-Floorball-Vocabulary/?lang=de&module=shots).
 
 Andere Sprachen: [English](shots.md) · [Svenska](shots.sv.md) · [Suomi](shots.fi.md) · [Čeština](shots.cs.md)
 

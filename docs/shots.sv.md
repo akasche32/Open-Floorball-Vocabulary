@@ -1,6 +1,6 @@
 # Open Floorball Vocabulary – Skott – v0.4.0
 
-Easier to browse: the [interactive term browser](https://jarse32.github.io/Open-Floorball-Vocabulary/?lang=sv&module=shots).
+Easier to browse: the [interactive term browser](https://akasche32.github.io/Open-Floorball-Vocabulary/?lang=sv&module=shots).
 
 Other languages: [English](shots.md) · [Deutsch](schuesse.md) · [Suomi](shots.fi.md) · [Čeština](shots.cs.md)
 

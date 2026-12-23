@@ -1,6 +1,6 @@
 # Open Floorball Vocabulary – Shots – v0.4.0
 
-Easier to browse: the [interactive term browser](https://jarse32.github.io/Open-Floorball-Vocabulary/?module=shots).
+Easier to browse: the [interactive term browser](https://akasche32.github.io/Open-Floorball-Vocabulary/?module=shots).
 
 Other languages: [Deutsch](schuesse.md) · [Svenska](shots.sv.md) · [Suomi](shots.fi.md) · [Čeština](shots.cs.md)
 

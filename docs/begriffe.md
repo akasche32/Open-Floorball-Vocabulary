@@ -1,6 +1,6 @@
 # Offenes Floorball-Vokabular – v0.4.0
 
-Bequemer zum Stöbern: die [interaktive Begriffsübersicht](https://jarse32.github.io/Open-Floorball-Vocabulary/?lang=de).
+Bequemer zum Stöbern: die [interaktive Begriffsübersicht](https://akasche32.github.io/Open-Floorball-Vocabulary/?lang=de).
 
 Andere Sprachen: [English](terms.md) · [Svenska](terms.sv.md) · [Suomi](terms.fi.md) · [Čeština](terms.cs.md)
 

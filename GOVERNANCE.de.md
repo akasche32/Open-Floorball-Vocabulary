@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](GOVERNANCE.md) · ← [Zurück zur README](README.de.md)
 
-Diese Seite ist für alle, die Tools auf dem Vokabular bauen oder Änderungen vorschlagen. Wer nur Begriffe nachschlagen will, ist in der [Begriffsübersicht](https://jarse32.github.io/Open-Floorball-Vocabulary/) besser aufgehoben.
+Diese Seite ist für alle, die Tools auf dem Vokabular bauen oder Änderungen vorschlagen. Wer nur Begriffe nachschlagen will, ist in der [Begriffsübersicht](https://akasche32.github.io/Open-Floorball-Vocabulary/) besser aufgehoben.
 
 ## Aufbau
 
